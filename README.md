@@ -72,16 +72,19 @@
 
 ### 📊 Estatísticas no GitHub (Dark Theme)
 
-<!-- 📊 Estatísticas no GitHub (Dark Theme) -->
+<!-- 📊 Estatísticas e Gráfico de Linguagens (Dark Theme) -->
 <div align="center">
+  <!-- Gráfico de barras com progresso percentual das linguagens -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=igor47g0&layout=donut-example&theme=tokyonight&bg_color=0d1117&title_color=00e5ff&text_color=c9d1d9&border_color=30363d&hide_border=false" alt="Gráfico de Linguagens" />
+  
+  <br /><br />
+
+  <!-- Estatísticas Gerais -->
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=igor47g0&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=00e5ff&text_color=c9d1d9&icon_color=00e5ff&border_color=30363d&include_all_commits=true&count_private=true" alt="Estatísticas GitHub igor47g0" />
-  <div align="center">
-  <img src="https://github-profile-trophies.vercel.app/?username=igor47g0&theme=tokyonight&column=6&margin-w=15&margin-h=15&no-bg=true" alt="Troféus GitHub igor47g0" />
-</div>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igor47g0&layout=compact&langs_count=6&theme=tokyonight&bg_color=00d1117&title_color=00e5ff&text_color=c9d1d9&border_color=30363d" alt="Linguagens mais utilizadas" />
 </div>
 
 <div align="center" style="margin-top: 10px;">
+  <!-- Sequência de Contribuições (Streak) -->
   <img height="175em" src="https://github-readme-streak-stats.herokuapp.com/?user=igor47g0&theme=tokyonight&background=0d1117&border=30363d&ring=00e5ff&fire=00e5ff&currStreakLabel=00e5ff" alt="Sequência de Contribuições" />
 </div>
 

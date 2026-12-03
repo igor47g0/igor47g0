@@ -70,14 +70,13 @@
 
 ---
 
-### 📊 Estatísticas no GitHub (Dark Theme)
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=igor47g0&bg_color=0d1117&color=c9d1d9&line=00e5ff&point=00e5ff&area=true&area_color=00e5ff&title_color=00e5ff&hide_border=false&border_color=30363d" alt="Gráfico de Atividade GitHub igor47g0" />
-
+### 📊 Estatísticas no GitHub 
+<div ![Popularidade de Linguagens de Programação](linguagens_programacao.png);>
+  <div>![Popularidade de Linguagens de Programação](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPO/main/linguagens_programacao.png)</div>
 </div>
-
+<p align="center">
+  <img src="linguagens_programacao.png" alt="Popularidade de Linguagens de Programação" width="700" />
+</p>
 
 ### 🌐 Conecte-se Comigo
 

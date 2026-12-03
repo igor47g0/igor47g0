@@ -71,12 +71,7 @@
 ---
 
 ### 📊 Estatísticas no GitHub 
-<div ![Popularidade de Linguagens de Programação](linguagens_programacao.png);>
-  <div>![Popularidade de Linguagens de Programação](https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPO/main/linguagens_programacao.png)</div>
-</div>
-<p align="center">
-  <img src="linguagens_programacao.png" alt="Popularidade de Linguagens de Programação" width="700" />
-</p>
+<img src="grafico_linguagens.html" width="100%" height="420px" frameborder="0"></iframe>
 
 ### 🌐 Conecte-se Comigo
 

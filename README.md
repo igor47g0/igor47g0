@@ -70,9 +70,6 @@
 
 ---
 
-### 📊 Estatísticas no GitHub 
-<img src="grafico_linguagens.html" width="100%" height="420px" frameborder="0"></iframe>
-
 ### 🌐 Conecte-se Comigo
 
 <div align="center">

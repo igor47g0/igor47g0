@@ -76,14 +76,6 @@
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=igor47g0&bg_color=0d1117&color=c9d1d9&line=00e5ff&point=00e5ff&area=true&area_color=00e5ff&title_color=00e5ff&hide_border=false&border_color=30363d" alt="Gráfico de Atividade GitHub igor47g0" />
 
-```mermaid
-xychart-beta
-    title "Linguagens / Contribuições (%)"
-    x-axis ["Java", "HTML/CSS", "JavaScript", "SQL"]
-    y-axis "Participação (%)" 0 --> 100
-    bar [40, 25, 20, 15]
-```
-
 </div>
 
 
